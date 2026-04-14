@@ -1,0 +1,11 @@
+{
+  "testEnvironment": "node",
+  "testMatch": ["**/__tests__/**/*.js", "**/*.test.js"],
+  "collectCoverageFrom": [
+    "routes/**/*.js",
+    "models/**/*.js",
+    "!node_modules/**"
+  ],
+  "coverageReporters": ["text", "lcov", "html"],
+  "setupFilesAfterFramework": []
+}
