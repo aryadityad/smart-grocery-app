@@ -255,7 +255,7 @@ smart-grocery-app/
 
 ## 🔗 Links
 
-- **GitHub Repository:** https://github.com/YOUR_USERNAME/smart-grocery-app
+- **GitHub Repository:** https://github.com/aryadityad/smart-grocery-app
 - **Live Demo:** http://localhost:3000 (local Docker)
 
 ---
